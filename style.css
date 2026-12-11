@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; }
+
+body {
+  max-width: 42rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font: 100%/1.5 system-ui, sans-serif;
+}
+
+h1 { margin-bottom: 0; }
+h2 { margin-top: 2rem; }
+.eyebrow { color: GrayText; }
+nav { margin-top: 2rem; }
+a { overflow-wrap: anywhere; }
